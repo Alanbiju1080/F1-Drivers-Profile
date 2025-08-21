@@ -30,11 +30,6 @@ const Home = () => {
     
     const navigate = useNavigate();
 
-    // useEffect(() => {
-    //     if (location.state && location.state.person) {
-    //         setPersons(location.state.person);
-    //     }
-    // }, [location, setPersons]);
     console.log(person.admin)
 
     const handleEdit=()=>{
